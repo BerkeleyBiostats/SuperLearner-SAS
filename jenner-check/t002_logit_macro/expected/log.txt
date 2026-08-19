@@ -1,0 +1,51 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cohort
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote cohort (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE3 changed to LOGIT.
+NOTE: Option TITLE4 changed to FITTING: LOGISTIC REGRESSION.
+NOTE: Option TITLE5 changed to VARIABLE SELECTION: ALL.
+NOTE: PROC LOGISTIC data=cohort
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: DATA _null_
+
+NOTE: Writing to fileref /tmp/work/r_fa17dc0d60cb4dd5a1d116443114e943/work/a6b82ace-3697-416b-af8f-e179de4faf12/f_LOGIT.sas (/tmp/work/r_fa17dc0d60cb4dd5a1d116443114e943/work/a6b82ace-3697-416b-af8f-e179de4faf12/f_LOGIT.sas)
+NOTE: DATA _null_ completed. Output written to fileref /tmp/work/r_fa17dc0d60cb4dd5a1d116443114e943/work/a6b82ace-3697-416b-af8f-e179de4faf12/f_LOGIT.sas (/tmp/work/r_fa17dc0d60cb4dd5a1d116443114e943/work/a6b82ace-3697-416b-af8f-e179de4faf12/f_LOGIT.sas)
+NOTE: PROC DATASETS library=WORK
+
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             AVRO
+       Physical Name      /tmp/work/r_fa17dc0d60cb4dd5a1d116443114e943/work/a6b82ace-3697-416b-af8f-e179de4faf12
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    COHORT                           DATA
+       2    _MYCOEF                          DATA
+
+NOTE: Deleting _MYCOEF (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: DATA _null_
+
+NOTE: Reading from fileref /tmp/work/r_fa17dc0d60cb4dd5a1d116443114e943/work/a6b82ace-3697-416b-af8f-e179de4faf12/f_LOGIT.sas (work/a6b82ace-3697-416b-af8f-e179de4faf12/f_LOGIT.sas)
+p_LOGIT = 1/(1+exp(-1*(
+-0.1174790804
++1.0004468603*W1
++-0.5083566089*W2
++4.3092401535*W3
+)));
+
+NOTE: Read 6 rows from /tmp/work/r_fa17dc0d60cb4dd5a1d116443114e943/work/a6b82ace-3697-416b-af8f-e179de4faf12/f_LOGIT.sas.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

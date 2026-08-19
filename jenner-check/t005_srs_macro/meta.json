@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_srs_macro",
+  "source_file": "SL/SUPERLEARNER_JSS_040312.sas",
+  "source_blob_sha": "62998f4e0e50beccf7333f9ba52c63b812f77337",
+  "source_commit": "8c1092b435dfeb23396bc0d789aebc2718d49db8",
+  "notes": "Caller for %SRS, a simple-random-sampling-without-replacement utility defined alongside %SUPERLEARNER (used internally by %STRAT_SRS for outcome-stratified fold sampling). Macro body copied verbatim; caller supplies a 20-row mock cohort in the ID/W-covariate shape sl_2015-11-30.sas simulates and draws a SAMP_PROB=0.5 subsample with a fixed seed."
+}

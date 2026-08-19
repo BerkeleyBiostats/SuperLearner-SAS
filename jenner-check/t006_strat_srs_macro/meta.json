@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_strat_srs_macro",
+  "source_file": "SL/SUPERLEARNER_JSS_040312.sas",
+  "source_blob_sha": "62998f4e0e50beccf7333f9ba52c63b812f77337",
+  "source_commit": "8c1092b435dfeb23396bc0d789aebc2718d49db8",
+  "notes": "Caller for %STRAT_SRS, the outcome-stratified sampling utility defined alongside %SUPERLEARNER (mirrors the stratified fold-assignment logic %SUPERLEARNER itself uses for binary outcomes). It calls %SRS once per outcome stratum, so both macro bodies are copied verbatim. Caller supplies a 20-row mock binary-outcome cohort and draws Y_SAMP_PROB=0.7 0.4 (different sampling rates per stratum) with a fixed seed."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_logit_cts01_macro",
+  "source_file": "SL/library/LOGIT_CTS01.sas",
+  "source_blob_sha": "873ed053fb8caa5b8e7ad50344a13de94cca5bc0",
+  "source_commit": "8c1092b435dfeb23396bc0d789aebc2718d49db8",
+  "notes": "Caller for %LOGIT_CTS01, the base learner for (0,1)-bounded continuous outcomes in the SuperLearner library (PROC LOGISTIC events/trials MODEL syntax with a constant trials indicator _ind=1, writes p_LOGIT_CTS01 prediction rule). Macro body copied verbatim; caller supplies a 20-row mock (0,1)-bounded outcome cohort, and WD is redirected from the original hardcoded Windows path to the current WORK library path."
+}

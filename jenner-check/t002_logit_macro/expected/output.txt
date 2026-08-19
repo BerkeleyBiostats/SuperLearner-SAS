@@ -1,0 +1,65 @@
+                                                         LOGIT
+                                              FITTING: LOGISTIC REGRESSION
+                                                VARIABLE SELECTION: ALL
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.COHORT     
+Response Variable          Y               
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+            Response Profile            
+      Probability modeled is Y='1'      
+
+Ordered Value  Y         Total Frequency
+-------------  --------  ---------------
+            1  0                       9
+            2  1                      11
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          12.384
+-2 Log L      4.384
+SC           16.367
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -0.1175          1.2894           0.0083      0.9274
+W1                1    1.0004          1.8502           0.2924      0.5887
+W2                1   -0.5084          2.0183           0.0634      0.8011
+W3                1    4.3092          2.0831           4.2795      0.0386
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+W1                 2.719         0.072       102.194
+W2                 0.601         0.012        31.422
+W3                74.384         1.254      >999.999
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.521
+Pairs                     99  c             1.000
+

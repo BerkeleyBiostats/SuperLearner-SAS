@@ -1,0 +1,27 @@
+                                                          OLS
+                                       FITTING: ORDINARY LEAST SQUARES REGRESSION
+                                                VARIABLE SELECTION: ALL
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: Y                                                  
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3       159.13152     53.04384    100.63    <.0001
+Error                  16         8.43398      0.52712                    
+Corrected Total        19       167.56550                                 
+
+Root MSE           0.72603    R-Square            0.9497
+Dependent Mean       3.61500    Adj R-Sq            0.9402
+Coeff Var         20.08390
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   2.15749         0.33266      6.49    <.0001
+W1                1   1.58555         0.35146      4.51    0.0004
+W2                1   0.71114         0.37145      1.91    0.0736
+W3                1   2.89228         0.23768     12.17    <.0001
+

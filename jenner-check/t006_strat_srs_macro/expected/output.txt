@@ -1,0 +1,22 @@
+                            Stratified SRS sample (Y_SAMP_PROB=0.7 0.4) out of 20-row cohort
+
+
+  Obs  ID  Y  W1  W2
+-----  --  -  --  --
+    1   4  0   0   0
+    2   9  0   0   0
+    3  10  1   1   0
+    4  11  0   0   1
+    5  12  1   1   1
+    6  13  0   0   0
+    7  14  0   1   0
+    8  15  0   0   1
+    9  17  0   1   0
+   10  19  0   0   0
+
+                            Stratified SRS sample (Y_SAMP_PROB=0.7 0.4) out of 20-row cohort
+
+Y  n
+-  -
+0  8
+1  2

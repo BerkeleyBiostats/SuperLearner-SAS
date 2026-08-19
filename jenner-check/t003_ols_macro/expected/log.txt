@@ -1,0 +1,56 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cohort
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote cohort (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE3 changed to OLS.
+NOTE: Option TITLE4 changed to FITTING: ORDINARY LEAST SQUARES REGRESSION.
+NOTE: Option TITLE5 changed to VARIABLE SELECTION: ALL.
+NOTE: PROC REG data=cohort
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref /tmp/work/r_a9f9025dd51c4bf6b5757ae50f4d5649/work/ce4f4241-c982-46fd-a433-5d317680b2f4/f_OLS.sas (/tmp/work/r_a9f9025dd51c4bf6b5757ae50f4d5649/work/ce4f4241-c982-46fd-a433-5d317680b2f4/f_OLS.sas)
+NOTE: DATA _null_ completed. Output written to fileref /tmp/work/r_a9f9025dd51c4bf6b5757ae50f4d5649/work/ce4f4241-c982-46fd-a433-5d317680b2f4/f_OLS.sas (/tmp/work/r_a9f9025dd51c4bf6b5757ae50f4d5649/work/ce4f4241-c982-46fd-a433-5d317680b2f4/f_OLS.sas)
+NOTE: PROC DATASETS library=WORK
+
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             AVRO
+       Physical Name      /tmp/work/r_a9f9025dd51c4bf6b5757ae50f4d5649/work/ce4f4241-c982-46fd-a433-5d317680b2f4
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    COHORT                           DATA
+       2    _MYCOEF                          DATA
+
+NOTE: Deleting _MYCOEF (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: DATA _null_
+
+NOTE: Reading from fileref /tmp/work/r_a9f9025dd51c4bf6b5757ae50f4d5649/work/ce4f4241-c982-46fd-a433-5d317680b2f4/f_OLS.sas (work/ce4f4241-c982-46fd-a433-5d317680b2f4/f_OLS.sas)
+p_OLS =
+2.1574906136
++1.5855473019*W1
++0.7111389114*W2
++2.8922762601*W3
+;
+
+NOTE: Read 6 rows from /tmp/work/r_a9f9025dd51c4bf6b5757ae50f4d5649/work/ce4f4241-c982-46fd-a433-5d317680b2f4/f_OLS.sas.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

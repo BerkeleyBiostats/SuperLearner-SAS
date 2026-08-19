@@ -1,0 +1,45 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cohort
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote cohort (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE3 changed to MEAN or NULL MODEL.
+NOTE: Option TITLE4 changed to FITTING: UNCONDITIONAL MEAN.
+NOTE: Option TITLE5 changed to VARIABLE SELECTION: ALL.
+NOTE: PROC MEANS
+NOTE: Output dataset _mean has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref /tmp/work/r_8f4bd50a8ed74a1588d68e3cafcd3ec3/work/f3bacd9d-3e8b-41f0-bb82-c9fca2703841/f_MEAN.sas (/tmp/work/r_8f4bd50a8ed74a1588d68e3cafcd3ec3/work/f3bacd9d-3e8b-41f0-bb82-c9fca2703841/f_MEAN.sas)
+NOTE: DATA _null_ completed. Output written to fileref /tmp/work/r_8f4bd50a8ed74a1588d68e3cafcd3ec3/work/f3bacd9d-3e8b-41f0-bb82-c9fca2703841/f_MEAN.sas (/tmp/work/r_8f4bd50a8ed74a1588d68e3cafcd3ec3/work/f3bacd9d-3e8b-41f0-bb82-c9fca2703841/f_MEAN.sas)
+NOTE: PROC DATASETS library=WORK
+
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             AVRO
+       Physical Name      /tmp/work/r_8f4bd50a8ed74a1588d68e3cafcd3ec3/work/f3bacd9d-3e8b-41f0-bb82-c9fca2703841
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    COHORT                           DATA
+       2    _MEAN                            DATA
+
+NOTE: Deleting _MEAN (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: DATA _null_
+
+NOTE: Reading from fileref /tmp/work/r_8f4bd50a8ed74a1588d68e3cafcd3ec3/work/f3bacd9d-3e8b-41f0-bb82-c9fca2703841/f_MEAN.sas (work/f3bacd9d-3e8b-41f0-bb82-c9fca2703841/f_MEAN.sas)
+p_MEAN =         0.6;
+
+NOTE: Read 1 rows from /tmp/work/r_8f4bd50a8ed74a1588d68e3cafcd3ec3/work/f3bacd9d-3e8b-41f0-bb82-c9fca2703841/f_MEAN.sas.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T05:30:00Z",
+  "_captured_run_id": "r_62fe1bf2dca64d8e8aea273da3fe2307",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cohort (20 rows, 4 columns).",
+    "NOTE: Wrote _sampY_0 (8 rows, 4 columns).",
+    "NOTE: Wrote _sampY_1 (2 rows, 4 columns).",
+    "NOTE: Wrote strat_sample (10 rows, 4 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
