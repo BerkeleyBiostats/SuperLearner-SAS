@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_mean_macro",
+  "source_file": "SL/library/MEAN.sas",
+  "source_blob_sha": "bd8adaf1c8873c94aa9c23e759dad35b212b01c8",
+  "source_commit": "8c1092b435dfeb23396bc0d789aebc2718d49db8",
+  "notes": "Caller for %MEAN, the null-model base learner in the SuperLearner library (PROC MEANS unconditional mean + writes p_MEAN prediction rule). Macro body copied verbatim; caller supplies a 10-row mock binary-outcome cohort in the shape sl_2015-11-30.sas simulates, and WD is redirected from the original hardcoded Windows path to the current WORK library path."
+}

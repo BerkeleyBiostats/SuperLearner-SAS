@@ -1,0 +1,86 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cohort
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote cohort (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _Y_0
+
+
+NOTE: Read 20 rows from cohort.
+NOTE: Wrote _Y_0 (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _Y_1
+
+
+NOTE: Read 20 rows from cohort.
+NOTE: Wrote _Y_1 (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _sampY_0
+
+
+NOTE: Read 10 rows from _Y_0.
+NOTE: Wrote _sampY_0 (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _sampY_1
+
+
+NOTE: Read 10 rows from _Y_1.
+NOTE: Wrote _sampY_1 (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA strat_sample
+
+
+NOTE: Read 8 rows from _sampY_0.
+NOTE: Read 2 rows from _sampY_1.
+NOTE: Wrote strat_sample (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             AVRO
+       Physical Name      /tmp/work/r_62fe1bf2dca64d8e8aea273da3fe2307/work/57bec96f-fcd3-4b40-b781-454c05acbb0e
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    COHORT                           DATA
+       2    STRAT_SAMPLE                     DATA
+       3    _SAMPY_0                         DATA
+       4    _SAMPY_1                         DATA
+       5    _Y_0                             DATA
+       6    _Y_1                             DATA
+
+NOTE: Deleting _SAMPY_0 (memtype=DATA).
+NOTE: Deleting _Y_1 (memtype=DATA).
+NOTE: Deleting _SAMPY_1 (memtype=DATA).
+NOTE: Deleting _Y_0 (memtype=DATA).
+NOTE: 4 dataset(s) deleted.
+NOTE: Option TITLE2 changed to Stratified SRS sample (Y_SAMP_PROB=0.7 0.4) out of 20-row cohort.
+NOTE: PROC SORT data=strat_sample
+
+NOTE: Read 10 rows from strat_sample.
+NOTE: Wrote strat_sample (10 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=strat_sample
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

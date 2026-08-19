@@ -1,0 +1,53 @@
+                                                      LOGIT_CTS01
+                             FITTING: LOGISTIC REGRESSION FOR CONTINUOUS OUTCOMES in (0,1)
+                                                VARIABLE SELECTION: ALL
+
+           The LOGISTIC Procedure           
+             Model Information              
+
+Data Set                    WORK._TEMP      
+Response Variable (Events)  Y               
+Response Variable (Trials)  _ind            
+Model                       binary logit    
+Optimization Technique      Fisher's scoring
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+            Response Profile            
+      Probability modeled is Y='1'      
+
+Ordered Value  Y         Total Frequency
+-------------  --------  ---------------
+            1  0                      10
+            2  1                       9
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                     Model Fit Statistics                     
+
+                                Intercept and Covariates
+Criterion  Intercept Only  Log Likelihood  Full Log Likelihood
+---------  --------------  --------------  -------------------
+AIC                29.625          22.409               17.758
+SC                 30.621          25.396               20.745
+-2 Log L           27.625          16.409               11.758
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -0.8203          0.9585           0.7325      0.3921
+W1                1    2.1487          1.8200           1.3938      0.2378
+W2                1    0.6633          2.1875           0.0920      0.7617
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+W1                 8.573         0.242       303.610
+W2                 1.941         0.027       141.272
+

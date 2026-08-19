@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_risk_macro",
+  "source_file": "SL/SUPERLEARNER_JSS_040312.sas",
+  "source_blob_sha": "62998f4e0e50beccf7333f9ba52c63b812f77337",
+  "source_commit": "8c1092b435dfeb23396bc0d789aebc2718d49db8",
+  "notes": "Caller for %RISK, the loss-scoring utility %SUPERLEARNER calls to rank candidate estimators by cross-validated risk and to report final risk on the training/test data. Exercises the LOG (negative Bernoulli loglikelihood) branch with BY-group (first./last.) aggregation over array-valued loss accumulators. Macro body copied verbatim; caller supplies a 10-row mock binary outcome with two already-fit candidate prediction columns (p_MEAN, p_LOGIT), the same shape %SUPERLEARNER produces internally after running its base learners."
+}

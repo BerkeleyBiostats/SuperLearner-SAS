@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_logit_macro",
+  "source_file": "SL/library/LOGIT.sas",
+  "source_blob_sha": "8e8e57bc79bde5a5772d6a215da5cd1078878c83",
+  "source_commit": "8c1092b435dfeb23396bc0d789aebc2718d49db8",
+  "notes": "Caller for %LOGIT, the logistic-regression base learner in the SuperLearner library (PROC LOGISTIC + ODS OUTPUT ParameterEstimates, writes p_LOGIT prediction rule). Macro body copied verbatim; caller supplies a 20-row mock binary-outcome cohort (sized up from an initial 10-row draft to clear a quasi-complete-separation warning) in the shape sl_2015-11-30.sas simulates, and WD is redirected from the original hardcoded Windows path to the current WORK library path."
+}

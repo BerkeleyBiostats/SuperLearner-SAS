@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cohort
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote cohort (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sample_half
+
+
+NOTE: Read 20 rows from cohort.
+NOTE: Wrote sample_half (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE2 changed to SRS sample (SAMP_PROB=0.5) out of 20-row cohort.
+NOTE: PROC PRINT data=sample_half
+
+NOTE: PROC PRINT completed: 12 observations printed, 4 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

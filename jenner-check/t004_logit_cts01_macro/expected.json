@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T05:22:00Z",
+  "_captured_run_id": "r_7556cbd4a1c0492196c4f7b6d5b592dc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cohort (20 rows, 4 columns).",
+    "NOTE: PROC LOGISTIC data=_temp",
+    "p_LOGIT_CTS01 = 1/(1+exp(-1*("
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

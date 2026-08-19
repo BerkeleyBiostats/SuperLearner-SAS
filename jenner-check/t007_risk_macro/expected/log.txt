@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA scored
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote scored (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=scored
+
+NOTE: Read 10 rows from scored.
+NOTE: Wrote scored (10 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA loss
+
+
+NOTE: Read 10 rows from scored.
+NOTE: Wrote loss (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE3 changed to Log-loss: scored.
+NOTE: PROC MEANS
+NOTE: Output dataset RISK_sum has 5 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE2 changed to LOG risk summary (RISK_sum).
+NOTE: PROC PRINT data=RISK_sum
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables

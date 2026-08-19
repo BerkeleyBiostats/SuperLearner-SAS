@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T05:15:00Z",
+  "_captured_run_id": "r_fa17dc0d60cb4dd5a1d116443114e943",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cohort (20 rows, 5 columns).",
+    "NOTE: PROC LOGISTIC data=cohort",
+    "p_LOGIT = 1/(1+exp(-1*("
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "quasi-complete separation"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

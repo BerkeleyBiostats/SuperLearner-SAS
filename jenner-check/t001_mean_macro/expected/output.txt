@@ -1,0 +1,11 @@
+                                                   MEAN or NULL MODEL
+                                              FITTING: UNCONDITIONAL MEAN
+                                                VARIABLE SELECTION: ALL
+
+                                                  The MEANS Procedure
+
+ Variable           Mean
+ -----------------------
+ Y             0.6000000
+ -----------------------
+

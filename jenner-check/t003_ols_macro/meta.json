@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ols_macro",
+  "source_file": "SL/library/OLS.sas",
+  "source_blob_sha": "e2b5b71e2604e209e933a061e78c3c410a58f902",
+  "source_commit": "8c1092b435dfeb23396bc0d789aebc2718d49db8",
+  "notes": "Caller for %OLS, the ordinary-least-squares base learner used for continuous outcomes in the SuperLearner library (PROC REG + ODS OUTPUT ParameterEstimates, writes p_OLS prediction rule). Macro body copied verbatim; caller supplies a 20-row mock continuous-outcome cohort, and WD is redirected from the original hardcoded Windows path to the current WORK library path."
+}
